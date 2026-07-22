@@ -35,7 +35,7 @@ http = "1"
 bytes = "1"
 proc-macro2 = "1"
 quote = "1"
-syn = { version = "2", features = ["full", "extra-traits"] }
+syn = { version = "3", features = ["full", "extra-traits"] }
 clap = { version = "4", features = ["derive"] }
 regex = "1"
 
